@@ -1,0 +1,22 @@
+# Visual Studio files
+.vs/
+Debug/
+Release/
+x64/
+SFML project/Debug/
+SFML project/Release/
+SFML project/x64/
+*.user
+*.suo
+*.db
+*.opendb
+*.VC.db
+*.ipch/
+*.log
+*.tlog
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.sdf
+*.opensdf
